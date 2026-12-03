@@ -1,12 +1,12 @@
 import { skills } from '../data/portfolio'
 
 const ICONS = {
-  Programming:            '※',
-  'Frameworks & APIs':    '◈',
-  'AI & Agentic Systems': '✦',
-  'Security & IAM':       '⊶',
-  Databases:              '◆',
-  'Cloud & Tools':        '⊷',
+  'Programming Languages': '※',
+  'Frameworks & APIs':     '◈',
+  'AI & Agentic Systems':  '✦',
+  'Security & IAM':        '⊶',
+  Databases:               '◆',
+  'Cloud & Tools':         '⊷',
 }
 
 export default function Skills() {

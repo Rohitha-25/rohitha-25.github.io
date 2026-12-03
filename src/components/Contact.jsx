@@ -28,16 +28,20 @@ export default function Contact() {
   const handleSubmit = async e => {
     e.preventDefault()
     setStatus('sending')
-    const response = await fetch('https://formspree.io/f/xvznazwo', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(form),
-    })
 
-    if (response.ok) {
+    try {
+      const response = await fetch('https://formspree.io/f/xvznazwo', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(form),
+      })
+
+      if (!response.ok) throw new Error('Message submission failed')
+
       setStatus('sent')
       setForm({ name: '', email: '', subject: '', message: '' })
-    } else {
+    } catch (error) {
+      console.error('Contact-form error:', error)
       setStatus('error')
     }
   }
@@ -160,30 +164,37 @@ export default function Contact() {
                 </button>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="flex flex-col gap-5">
-                <div className="grid sm:grid-cols-2 gap-5">
-                  <Field label="Full Name" id="name" name="name" value={form.name}
-                         onChange={handleChange} placeholder="Sherlock Holmes" required />
-                  <Field label="Email Address" id="email" name="email" type="email"
-                         value={form.email} onChange={handleChange}
-                         placeholder="sholmes@mail.com" required />
-                </div>
-                <Field label="Subject" id="subject" name="subject" value={form.subject}
-                       onChange={handleChange} placeholder="What's this about?" />
-                <Field label="Message" id="message" name="message" value={form.message}
-                       onChange={handleChange} placeholder="Every great project starts with a conversation.."
-                       textarea rows={5} required />
+              <>
+                {status === 'error' && (
+                  <p role="alert" className="text-sm text-red-600">
+                    Something went wrong. Please try again or email me directly.
+                  </p>
+                )}
+                <form onSubmit={handleSubmit} className="flex flex-col gap-5">
+                  <div className="grid sm:grid-cols-2 gap-5">
+                    <Field label="Full Name" id="name" name="name" value={form.name}
+                          onChange={handleChange} placeholder="Tony Stark" required />
+                    <Field label="Email Address" id="email" name="email" type="email"
+                          value={form.email} onChange={handleChange}
+                          placeholder="ironman@starktech.com" required />
+                  </div>
+                  <Field label="Subject" id="subject" name="subject" value={form.subject}
+                        onChange={handleChange} placeholder="What's the mission about?" />
+                  <Field label="Message" id="message" name="message" value={form.message}
+                        onChange={handleChange} placeholder="J.A.R.V.I.S. is listening..."
+                        textarea rows={5} required />
 
-                <button type="submit" disabled={status === 'sending'}
-                        className="btn-primary w-fit disabled:opacity-70 disabled:cursor-not-allowed">
-                  {status === 'sending' ? 'Sending…' : 'Send Message'}
-                  {status !== 'sending' && (
-                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
-                    </svg>
-                  )}
-                </button>
-              </form>
+                  <button type="submit" disabled={status === 'sending'}
+                          className="btn-primary w-fit disabled:opacity-70 disabled:cursor-not-allowed">
+                    {status === 'sending' ? 'Sending…' : 'Send Message'}
+                    {status !== 'sending' && (
+                      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
+                      </svg>
+                    )}
+                  </button>
+                </form>
+              </>
             )}
           </div>
         </div>

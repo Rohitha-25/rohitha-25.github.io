@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react'
 import { personal } from '../data/portfolio'
 
 const NAV_LINKS = [
-  { label: 'About',      href: '#about'      },
+  { label: 'About',      href: '#about'       },
   { label: 'Projects',   href: '#projects'    },
   { label: 'Skills',     href: '#skills'      },
   { label: 'Experience', href: '#experience'  },
@@ -21,11 +21,16 @@ export default function Navbar() {
       // Scroll-spy
       const sections = NAV_LINKS.map(l => document.querySelector(l.href))
       let current = ''
+      
       sections.forEach(sec => {
-        if (sec && window.scrollY >= sec.offsetTop - 120) current = '#' + sec.id
+        if (sec && window.scrollY >= sec.offsetTop - 120) {
+          current = '#' + sec.id
+        }
       })
       setActive(current)
     }
+
+    onScroll()
 
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)

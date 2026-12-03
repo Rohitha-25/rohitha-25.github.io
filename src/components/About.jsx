@@ -1,4 +1,5 @@
 import { personal } from '../data/portfolio'
+import { ChessKnight, Music2, Camera } from "lucide-react"
 
 export default function About() {
   return (
@@ -20,6 +21,27 @@ export default function About() {
                 {para}
               </p>
             ))}
+          </div>
+
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
+            <span className="text-olive-600 font-body text-sm">
+              Away from the terminal:
+            </span>
+
+            <span className="flex items-center gap-2 text-olive-700 text-sm">
+              <ChessKnight size={16} />
+              Chess
+            </span>
+
+            <span className="flex items-center gap-2 text-olive-700 text-sm">
+              <Music2 size={16} />
+              Music
+            </span>
+
+            <span className="flex items-center gap-2 text-olive-700 text-sm">
+              <Camera size={16} />
+              Photography & Travel
+            </span>
           </div>
 
           <div className="flex flex-wrap gap-4 pt-2">

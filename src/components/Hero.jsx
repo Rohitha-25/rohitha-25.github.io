@@ -1,4 +1,5 @@
 import { personal } from '../data/portfolio'
+import { MapPin } from 'lucide-react'
 
 /* ── Social icon SVGs ── */
 const LinkedinIcon = () => (
@@ -160,7 +161,7 @@ export default function Hero() {
               {/* Location badge */}
               <div className="absolute -bottom-4 left-6 z-20 bg-cream-50 border border-warm-200
                               shadow-lg shadow-olive-900/10 px-4 py-2.5 flex items-center gap-2">
-                <span className="text-olive-500 text-xs">📍</span>
+                <MapPin size={14} className="text-olive-500" />
                 <span className="font-body text-xs text-olive-600 font-medium">{personal.location}</span>
               </div>
             </div>
