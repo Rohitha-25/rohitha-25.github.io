@@ -4,8 +4,8 @@ export const personal = {
   role:      'Software Engineer | AI & Identity Security',
   tagline:   'Engineering what\'s next.',
   bio: [
-    'I\'m a Software Engineer experienced in building full-stack applications, REST APIs, and AI-powered systems using Java, Spring Boot, React.js, Python, and relational databases. My work spans backend development, secure authentication and authorization, cloud deployment, and AI-integrated systems, including RAG pipelines and agentic AI workflows.',
-    'I\'m particularly interested in the intersection of AI and identity security. Through hands-on projects, I\'ve explored OAuth 2.0/OIDC, Okta and Auth0 integrations, privileged access management, LLM integration, and multi-agent systems. I enjoy learning by building, experimenting with new technologies, and turning ideas into practical solutions.',
+    'I\'m a Software Engineer with experience building full-stack applications, REST APIs, and AI-powered systems using Java, Spring Boot, React.js, and Python. My work spans backend development, secure authentication and authorization, cloud deployment, and AI-integrated applications, including RAG pipelines and agentic AI workflows.',
+    'I have hands-on experience exploring Identity and Access Management (IAM) through Okta and Auth0, working with OAuth 2.0, OIDC, JWT, MFA, and RBAC. I\'m particularly interested in the intersection of AI and identity security, including AI-agent governance, privileged access management, and secure application development. I enjoy learning by building and turning ideas into practical solutions.',
   ],
   location:  'Hyderabad, India',
   email:     'rohithaponnapalli25@gmail.com',
@@ -29,7 +29,7 @@ export const experience = [
       'Developed responsive React.js interfaces and integrated Spring Boot REST APIs using Axios; implemented SQL-based data management and supported Docker-based deployment on AWS Elastic Beanstalk.',
       'Completed a structured 5-month full-stack engineering training program gaining hands-on experience in Java, Spring Boot, React.js, SQL, REST API development, and cloud deployment.',
     ],
-    stack:  ['Java', 'Spring Boot', 'React.js', 'MySQL', 'RESTful APIs', 'AWS', 'Docker'],
+    stack:  ['Java', 'Spring Boot', 'React.js', 'MySQL', 'RESTful APIs', 'Docker', 'AWS'],
   },
 ]
 
@@ -55,6 +55,24 @@ export const projects = [
   },
   {
     id:    2,
+    name:  'Okta IAM — Hands-on Implementation',
+    desc:  'A hands-on exploration of the Okta Identity and Access Management platform, covering user and group management, OIDC applications, authentication policies, and authorization servers. Implemented and tested OAuth 2.0/OIDC authentication flows using Postman, and explored Okta Workflows, user-triggered automation, inline hooks, OAuth connections, and key-based authentication.',
+    tags: [
+      'Okta',
+      'IAM',
+      'OAuth 2.0',
+      'OIDC',
+      'Authorization Servers',
+      'Postman',
+      'Okta Workflows',
+      'Inline Hooks',
+      'System Log API',
+    ],
+    repo:  'https://github.com/Rohitha-25/Okta-IAM',
+    color: 'bg-warm-100',
+  },
+  {
+    id:    3,
     name:  'Project P — AI-Assisted Privileged Access Monitoring',
     desc:  'An AI-assisted privileged access monitoring system that integrates the Okta System Log API with Python and FastAPI to detect identity and authentication events. Uses LangGraph and Google Gemini to investigate security events and generate actionable recommendations for human review.',
     tags: [
@@ -67,25 +85,7 @@ export const projects = [
       'Security Monitoring',
     ],
     repo:  'https://github.com/Rohitha-25/Project-P',
-    color: 'bg-warm-100',
-  },
-  {
-    id:    3,
-    name:  'Seek AI — Document Query Application',
-    desc: 'A secure full-stack RAG application for querying uploaded documents using natural language. Users authenticate with JWT, upload documents, and receive context-grounded answers through a pipeline powered by Apache Tika, Gemini embeddings, similarity search, and Google Gemini.',
-    tags: [
-      'Spring Boot',
-      'Spring Security',
-      'Spring AI',
-      'React.js',
-      'TypeScript',
-      'PostgreSQL',
-      'JWT',
-      'Apache Tika',
-      'Google Gemini',
-    ],
-    repo:  'https://github.com/Rohitha-25/Seek-AI-Backend',
-    color: 'bg-cream-200',
+    color: 'bg-cream-100',
   },
   {
     id:    4,
@@ -107,19 +107,25 @@ export const projects = [
 
 export const skills = [
   {
-    category: 'Programming Languages',
-    items: ['Python', 'Java', 'JavaScript', 'TypeScript'],
+    category: 'Identity & Security',
+    items: [
+      'Okta',
+      'Auth0',
+      'OAuth 2.0',
+      'OIDC',
+      'JWT',
+      'MFA',
+      'RBAC',
+      'PAM/JIT',
+    ],
   },
   {
-    category: 'Frameworks & APIs',
+    category: 'Okta Platform',
     items: [
-      'Spring Boot',
-      'Spring Security',
-      'React.js',
-      'Next.js',
-      'FastAPI',
-      'JPA/Hibernate',
-      'RESTful APIs',
+      'User & Group Management',
+      'OIDC Applications',
+      'Okta Workflows',
+      'System Log API',
     ],
   },
   {
@@ -135,24 +141,26 @@ export const skills = [
     ],
   },
   {
-    category: 'Security & IAM',
+    category: 'Programming Languages',
+    items: ['Python', 'Java', 'JavaScript', 'TypeScript'],
+  },
+  {
+    category: 'Frameworks & APIs',
     items: [
-      'Okta',
-      'Auth0',
-      'OAuth 2.0',
-      'OIDC',
-      'JWT',
-      'MFA',
-      'RBAC',
-      'PAM/JIT',
+      'Spring',
+      'React.js',
+      'Next.js',
+      'FastAPI',
+      'JPA/Hibernate',
+      'RESTful APIs',
     ],
   },
   {
     category: 'Databases',
     items: [
-      'Oracle SQL',
-      'MySQL',
       'PostgreSQL',
+      'MySQL',
+      'Oracle SQL',
       'MongoDB',
     ],
   },
@@ -162,6 +170,7 @@ export const skills = [
       'AWS (EC2, S3, Elastic Beanstalk)',
       'Docker',
       'Git',
+      'Postman',
     ],
   },
 ]
