@@ -64,7 +64,7 @@ export const projects = [
       'REST APIs',
       'Security Monitoring',
     ],
-    repo:  'https://github.com/Rohitha-25/Privy',
+    repo:  'https://github.com/Rohitha-25/Project-P',
     color: 'bg-warm-100',
   },
   {
@@ -82,7 +82,7 @@ export const projects = [
       'RAG Document Retrieval',
       'Audit Trails',
     ],
-    repo:  'https://github.com/Rohitha-25/SentinelAI-Backend',
+    repo:  'https://github.com/Rohitha-25/Aegis-Backend',
     color: 'bg-cream-100',
   },
   {
