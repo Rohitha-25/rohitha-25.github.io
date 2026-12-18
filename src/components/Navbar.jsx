@@ -3,8 +3,8 @@ import { personal } from '../data/portfolio'
 
 const NAV_LINKS = [
   { label: 'About',      href: '#about'       },
-  { label: 'Projects',   href: '#projects'    },
   { label: 'Skills',     href: '#skills'      },
+  { label: 'Projects',   href: '#projects'    },
   { label: 'Experience', href: '#experience'  },
   { label: 'Contact',    href: '#contact'     },
 ]
@@ -77,7 +77,7 @@ export default function Navbar() {
 
         {/* CTA */}
         <a
-          href="/resume/rohitha_resume.pdf"
+          href="/resume/Rohitha_Ponnapalli_Resume.pdf"
           target='_blank'
           rel="noopener noreferrer"
           className="hidden md:inline-flex btn-primary text-xs px-5 py-2.5"

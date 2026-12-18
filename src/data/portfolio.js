@@ -1,11 +1,11 @@
 export const personal = {
   name:      'Rohitha Ponnapalli',
   initials:  'Rohitha Ponnapalli',
-  role:      'Software Engineer | AI & Identity Security',
-  tagline:   'Engineering what\'s next.',
+  role:      'Okta IAM | Identity Security | AI & Software Engineering',
+  tagline:   'Engineering secure applications.',
   bio: [
-    'I\'m a Software Engineer with experience building full-stack applications, REST APIs, and AI-powered systems using Java, Spring Boot, React.js, and Python. My work spans backend development, secure authentication and authorization, cloud deployment, and AI-integrated applications, including RAG pipelines and agentic AI workflows.',
-    'I have hands-on experience exploring Identity and Access Management (IAM) through Okta and Auth0, working with OAuth 2.0, OIDC, JWT, MFA, and RBAC. I\'m particularly interested in the intersection of AI and identity security, including AI-agent governance, privileged access management, and secure application development. I enjoy learning by building and turning ideas into practical solutions.',
+    'I am an IAM enthusiast with a software engineering background and hands-on experience exploring the Okta platform. My work includes user and group management, OIDC application integration, OAuth 2.0 authentication flows, authorization servers, and identity automation using Okta Workflows.',
+    'I am interested in the intersection of identity security and AI, particularly secure authentication, access governance, privileged access management, and AI agent security. I also enjoy building backend applications, REST APIs, and AI-powered systems using Java, Spring Boot, Python, and modern AI frameworks.'
   ],
   location:  'Hyderabad, India',
   email:     'rohithaponnapalli25@gmail.com',
@@ -36,27 +36,8 @@ export const experience = [
 export const projects = [
   {
     id:    1,
-    name:  'A.E.G.I.S. — AI Enterprise Governance & Identity Security',
-    desc: 'An Avengers-inspired multi-agent enterprise governance platform that brings specialized AI agents together to secure AI-driven operations. Implements OAuth 2.0/OIDC authentication, JWT-based authorization, RBAC, and least-privilege access, combining RAG-powered enterprise analysis, auditability, and privileged access workflows.',
-    tags: [
-      'Spring Boot',
-      'Spring Security',
-      'Spring AI',
-      'React.js',
-      'PostgreSQL',
-      'Auth0',
-      'Least Privilege',
-      'PAM/JIT',
-      'RAG',
-      'Google Gemini',
-    ],
-    repo:  'https://github.com/Rohitha-25/Aegis-Backend',
-    color: 'bg-olive-100',
-  },
-  {
-    id:    2,
-    name:  'Okta IAM — Hands-on Implementation',
-    desc:  'A hands-on exploration of the Okta Identity and Access Management platform, covering user and group management, OIDC applications, authentication policies, and authorization servers. Implemented and tested OAuth 2.0/OIDC authentication flows using Postman, and explored Okta Workflows, user-triggered automation, inline hooks, OAuth connections, and key-based authentication.',
+    name:  'Okta IAM — Platform Administration & Identity Integration',
+    desc:  'A hands-on exploration of the Okta Identity and Access Management platform, covering user and group management, OIDC applications, authentication policies, and authorization servers. Implemented and tested OAuth 2.0/OIDC authentication flows using Postman, and explored Okta Workflows, user-triggered automation, and OAuth connections.',
     tags: [
       'Okta',
       'IAM',
@@ -65,18 +46,17 @@ export const projects = [
       'Authorization Servers',
       'Postman',
       'Okta Workflows',
-      'Inline Hooks',
       'System Log API',
     ],
     repo:  'https://github.com/Rohitha-25/Okta-IAM',
-    color: 'bg-warm-100',
+    color: 'bg-olive-100',
   },
   {
-    id:    3,
-    name:  'Project P — AI-Assisted Privileged Access Monitoring',
+    id:    2,
+    name:  'Privy — AI-Assisted Privileged Access Monitoring',
     desc:  'An AI-assisted privileged access monitoring system that integrates the Okta System Log API with Python and FastAPI to detect identity and authentication events. Uses LangGraph and Google Gemini to investigate security events and generate actionable recommendations for human review.',
     tags: [
-      'Okta IAM',
+      'Okta System Log API',
       'Python',
       'FastAPI',
       'LangGraph',
@@ -84,7 +64,25 @@ export const projects = [
       'REST APIs',
       'Security Monitoring',
     ],
-    repo:  'https://github.com/Rohitha-25/Project-P',
+    repo:  'https://github.com/Rohitha-25/Privy',
+    color: 'bg-warm-100',
+  },
+  {
+    id:    3,
+    name:  'SentinelAI — AI Agent Identity & Security',
+    desc: 'A web platform built with Spring Boot and React.js featuring AI agent-based functionalities for performing user-requested tasks. Implements user authentication, JWT-based authorization, and role-based permissions to control access to application resources. Includes document retrieval and audit trail tracking to support information access and monitoring of agent activities.',
+    tags: [
+      'Spring Boot',
+      'Spring Security',
+      'Spring AI',
+      'React.js',
+      'PostgreSQL',
+      'JWT',
+      'RBAC',
+      'RAG Document Retrieval',
+      'Audit Trails',
+    ],
+    repo:  'https://github.com/Rohitha-25/SentinelAI-Backend',
     color: 'bg-cream-100',
   },
   {
@@ -107,70 +105,54 @@ export const projects = [
 
 export const skills = [
   {
-    category: 'Identity & Security',
-    items: [
-      'Okta',
-      'Auth0',
-      'OAuth 2.0',
-      'OIDC',
-      'JWT',
-      'MFA',
-      'RBAC',
-      'PAM/JIT',
-    ],
-  },
-  {
     category: 'Okta Platform',
     items: [
       'User & Group Management',
       'OIDC Applications',
+      'Application Assignments',
+      'Authorization Servers',
       'Okta Workflows',
       'System Log API',
     ],
   },
   {
-    category: 'AI & Agentic Systems',
+    category: 'IAM Fundamentals',
+    items: [
+      'Authentication',
+      'Authorization',
+      'SSO',
+      'MFA',
+      'RBAC',
+      'ABAC',
+      'Identity Lifecycle',
+      'Least Privilege',
+    ],
+  },
+  {
+    category: 'Auth & Protocols',
+    items: [
+      'OAuth 2.0',
+      'OIDC',
+      'JWT',
+      'Access Tokens',
+      'API Scopes',
+      'Client Authentication',
+    ],
+  },
+  {
+    category: 'Programming',
+    items: ['Python', 'Java', 'Spring Boot', 'React.js', 'FastAPI'],
+  },
+  {
+    category: 'AI, Data & Cloud',
     items: [
       'RAG',
-      'LangChain',
       'LangGraph',
-      'Spring AI',
       'Google Gemini',
-      'Embeddings',
-      'Semantic Search',
-    ],
-  },
-  {
-    category: 'Programming Languages',
-    items: ['Python', 'Java', 'JavaScript', 'TypeScript'],
-  },
-  {
-    category: 'Frameworks & APIs',
-    items: [
-      'Spring',
-      'React.js',
-      'Next.js',
-      'FastAPI',
-      'JPA/Hibernate',
-      'RESTful APIs',
-    ],
-  },
-  {
-    category: 'Databases',
-    items: [
       'PostgreSQL',
       'MySQL',
-      'Oracle SQL',
-      'MongoDB',
-    ],
-  },
-  {
-    category: 'Cloud & Tools',
-    items: [
-      'AWS (EC2, S3, Elastic Beanstalk)',
-      'Docker',
+      'AWS',
       'Git',
-      'Postman',
     ],
   },
 ]

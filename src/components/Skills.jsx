@@ -1,13 +1,11 @@
 import { skills } from '../data/portfolio'
 
 const ICONS = {
-  'Identity & Security':   '⊶',
   'Okta Platform':         '⩇',
-  'Programming Languages': '※',
-  'Frameworks & APIs':     '◈',
-  'AI & Agentic Systems':  '✦',
-  Databases:               '◆',
-  'Cloud & Tools':         '⊷',
+  'IAM Fundamentals':      '⊶',
+  'Auth & Protocols':      '⊷',
+  'Programming':           '◆',
+  'AI, Data & Cloud':      '✦',
 }
 
 export default function Skills() {
@@ -28,18 +26,17 @@ export default function Skills() {
             <div
               key={group.category}
               className={`
-                col-span-1 sm:col-span-3 lg:col-span-4
-                ${index === skills.length - 1
-                  ? 'sm:col-start-3 lg:col-start-5'
-                  : ''}
-                flex flex-col gap-5
-                bg-cream-50
-                border border-warm-200
-                p-7
-                hover:border-olive-200
-                hover:shadow-lg hover:shadow-olive-900/5
-                transition-all duration-300
-              `}
+              col-span-1 sm:col-span-3 lg:col-span-4
+              ${index === 3 ? 'sm:col-start-2 lg:col-start-3' : ''}
+              ${index === 4 ? 'sm:col-start-4 lg:col-start-7' : ''}
+              flex flex-col gap-5
+              bg-cream-50
+              border border-warm-200
+              p-7
+              hover:border-olive-200
+              hover:shadow-lg hover:shadow-olive-900/5
+              transition-all duration-300
+            `}
             >
               <div className="flex items-center gap-3 pb-4 border-b border-warm-200">
                 <span className="text-olive-400 text-lg">

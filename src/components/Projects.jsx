@@ -35,7 +35,7 @@ export default function Projects() {
                   {String(idx + 1).padStart(2, '0')}
                 </span>
 
-                <h3 className="font-display text-3xl font-semibold text-olive-900 leading-tight pr-5">
+                <h3 className="font-display text-3xl font-semibold text-olive-900 leading-tight pr-16">
                   {proj.name}
                 </h3>
 
